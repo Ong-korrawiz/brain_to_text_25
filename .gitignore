@@ -1,0 +1,30 @@
+# Python-generated files
+__pycache__/
+*.py[cod]
+*.so
+build/
+dist/
+wheels/
+*.egg-info/
+
+# Virtual environments and local interpreter pinning
+.venv/
+.python-version
+
+# Tool caches and notebook state
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+.ipynb_checkpoints/
+
+# Large local datasets and training outputs
+data/
+runs/
+checkpoints/
+outputs/
+logs/
+wandb/
+nejm-brain-to-text/

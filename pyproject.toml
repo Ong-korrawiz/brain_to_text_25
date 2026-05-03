@@ -1,0 +1,43 @@
+[project]
+name = "brain-to-text-25"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    # PyTorch and related
+    "torch",
+    "torchvision",
+    "torchaudio",
+    # Data processing and analysis
+    "numpy==2.1.2",
+    "pandas==2.3.0",
+    "scipy==1.15.2",
+    "h5py==3.13.0",
+    # Machine learning and NLP
+    "scikit-learn==1.6.1",
+    "transformers==4.53.0",
+    "tokenizers==0.21.2",
+    "accelerate==1.8.1",
+    "bitsandbytes==0.46.0",
+    "sentencepiece",
+    "editdistance==0.8.1",
+    "g2p_en==2.1.0",
+    "huggingface-hub==0.33.1",
+    # Visualization and notebooks
+    "matplotlib==3.10.1",
+    "jupyter==1.1.1",
+    "tensorboard",
+    "tensorboardX",
+    # Utilities
+    "tqdm==4.67.1",
+    "Pillow",
+    "pyyaml>=5.1",
+    "omegaconf==2.3.0",
+    "redis==5.2.1",
+    "flake8==3.8.2",
+    "typeguard",
+    "textgrid",
+    "nejm-brain-to-text @ file://$./nejm-brain-to-text",
+
+]
